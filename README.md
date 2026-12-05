@@ -6,8 +6,12 @@ I spend a lot of time experimenting with ideas, working through bugs, and improv
 
 ## What I'm working on
 
+- **[Wolfrs](https://github.com/Ahaduzzamankhan/wolfrs)** — most important project for me and helpful for rust devs
 - **[Sunbird](https://github.com/Ahaduzzamankhan/sunbird)** — contributing to desktop runtime features, plugin APIs, RPC compatibility, and CI improvements.
 - **[FlexUI](https://github.com/Ahaduzzamankhan/flexui)** — a UI tooling project with a compiler and cross-platform package installer.
+
+## archived 
+
 - **[Study Flow](https://github.com/Ahaduzzamankhan/study-flow)** — a desktop study planner with sessions, tasks, notes, goals, and analytics.
 - **[TimeFlow](https://github.com/Ahaduzzamankhan/timeflow)** — a time and countdown dashboard.
 - **[HumanSignal](https://github.com/Ahaduzzamankhan/humansignal)** — a project exploring linguistic analysis and natural-writing refinement.
